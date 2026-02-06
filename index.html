@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICT Inventory Equipment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>ICT Inventory Equipment</h1>
+    <p class="subtitle">Track your equipment details quickly.</p>
+
+    <form id="inventory-form" class="card">
+      <div class="grid">
+        <label>Property No.
+          <input type="text" name="propertyNo" required />
+        </label>
+        <label>Serial No.
+          <input type="text" name="serialNo" required />
+        </label>
+        <label>Unit of Measure
+          <input type="text" name="unitOfMeasure" required />
+        </label>
+        <label>Item
+          <input type="text" name="item" required />
+        </label>
+        <label>Brand
+          <input type="text" name="brand" required />
+        </label>
+        <label>Model
+          <input type="text" name="model" required />
+        </label>
+      </div>
+      <button type="submit">Add Equipment</button>
+    </form>
+
+    <section class="card">
+      <h2>Inventory List</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Property No.</th>
+              <th>Serial No.</th>
+              <th>Unit of Measure</th>
+              <th>Item</th>
+              <th>Brand</th>
+              <th>Model</th>
+            </tr>
+          </thead>
+          <tbody id="inventory-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
